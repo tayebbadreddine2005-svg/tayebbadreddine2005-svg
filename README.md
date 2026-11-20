@@ -10,7 +10,7 @@
 
 ### Featured project: Ask PJC
 An AI assistant inside the MyPJC student portal that answers student questions 24/7 from official college sources.
-- Hundreds of college web pages and official documents, organized by department
+- Official college web pages and documents, organized by department
 - Live academic calendar, so deadlines update on their own
 - Every link checked against official sources; crisis questions get emergency help first
 - Tested with 21,000+ questions across Claude Haiku and open-source Qwen models
